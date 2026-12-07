@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>会议纪要</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="apple-touch-icon" href="/static/icons/icon-192.png">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="login" class="overlay hidden">
+    <div class="card">
+      <h2>输入访问口令</h2>
+      <input id="code" type="password" inputmode="numeric" autocomplete="off" placeholder="访问口令">
+      <button id="login-btn" class="primary">进入</button>
+      <p id="login-err" class="err"></p>
+    </div>
+  </div>
+
+  <header>
+    <h1>会议纪要</h1>
+    <span id="net" class="muted"></span>
+  </header>
+
+  <main>
+    <section id="new" class="panel">
+      <button id="record" class="primary big">开始录音</button>
+      <label class="filebtn">
+        <input id="file" type="file" accept="audio/*" hidden>
+        上传音频文件
+      </label>
+      <p id="rec-status" class="muted"></p>
+    </section>
+
+    <section id="jobs" class="panel">
+      <h2>记录</h2>
+      <ul id="job-list"></ul>
+    </section>
+
+    <section id="detail" class="panel hidden">
+      <button id="back" class="ghost">返回</button>
+      <div id="detail-body"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

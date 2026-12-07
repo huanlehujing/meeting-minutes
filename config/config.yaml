@@ -1,0 +1,24 @@
+media:
+  ffmpeg: "C:\\Users\\wrh\\tools\\ffmpeg\\bin\\ffmpeg.exe"
+
+asr:
+  model: paraformer-zh
+  vad_model: fsmn-vad
+  punc_model: ct-punc
+  spk_model: cam++
+  device: cuda
+  batch_size_s: 300
+
+llm:
+  base_url: https://api.teamorouter.ai/v1
+  model: deepseek-v4-flash
+  timeout_seconds: 180
+
+server:
+  host: 0.0.0.0
+  port: 8787
+
+tunnel:
+  binary: cloudflared
+  # named_tunnel 与 quick 二选一：quick 每次启动分配随机网址，适合演示
+  mode: quick
